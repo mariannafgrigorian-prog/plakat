@@ -1,5 +1,5 @@
 @font-face {
-    font-family: "AngleciaProDisplay";
-    src: url(../fonts/Angleciaprodisplayregular.woff);
-    font-style: normal;
+  font-family: "AA Strejen";
+  src: url("../fonts/AA Strejen.otf") format("opentype");
+  font-display: swap;
 }
