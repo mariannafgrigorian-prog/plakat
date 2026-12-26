@@ -13,8 +13,7 @@ header { height: 79.35cqw; overflow: hidden; }
   width: 40%;
   left: 61.5%;
   top: 6.8cqw;
-  filter: grayscale(1);
-  clip-path: polygon(65% 0,100% 0,100% 100%,0 100%,0 75%,5% 72%,2% 68%,1% 64%,6% 60%,28% 53%,24% 51%,29% 48%,24% 44%,28% 41%,18% 34%,15% 29%,15% 21%,18% 16%,27% 10%,28% 6%,37% 3%);
+  filter: grayscale(1) url("#grain");
 }
 h1 {
   background: black;
@@ -37,8 +36,7 @@ h1 {
 }
 @keyframes appear {
   0%, 57%, 100% { opacity: 0; }
-  3%, 36% { opacity: 1; translate: 0; }
-  33% { translate: 1.1cqw -.6cqw; }
+  3% { opacity: 1; }
 }
 .fear {
   position: relative;
@@ -87,7 +85,7 @@ h2 span + span::before { animation-delay: .75s; }
   aspect-ratio: 1;
   border-radius: 50%;
   background: center / 141% url("../assets/eye.jpg");
-  filter: grayscale(1);
+  filter: grayscale(1) url("#grain");
   animation: roll var(--speed) steps(24) var(--delay) infinite, twitch 3.8s step-end var(--delay) infinite;
 }
 .eyes i:nth-child(even) { animation-direction: reverse, normal; }
@@ -191,7 +189,7 @@ h2 span + span::before { animation-delay: .75s; }
   background: url("../assets/tooth.svg") center / contain no-repeat;
 }
 .mouth .closed { width: 100%; left: 0; top: 8%; opacity: 0; animation: shut 4.7s step-end infinite; }
-.mouth img { filter: blur(clamp(.35px, .085cqw, 1.6px)) contrast(1.13); }
+.mouth img { filter: contrast(1.07) url("#grain"); }
 @keyframes bite {
   0%, 41%, 78%, 100% { opacity: 1; scale: 1; }
   21%, 66% { scale: 1 .83; }
@@ -209,10 +207,72 @@ footer {
   padding: 0 3.5%;
   font-size: 2.15cqw;
 }
+.phone { display: none; }
+
 @media (max-width: 600px) {
-  .fear { font-size: 4cqw; line-height: 5.1cqw; }
-  .ribbon { font-size: 4.2cqw; }
-  footer { flex-direction: column; justify-content: center; gap: 2cqw; height: 16cqw; font-size: 3.2cqw; }
+  /* Высота первого экрана для макетов 390, 375 и 320. */
+  header { height: 177.18cqw; }
+  h1 {
+    width: 73.6%;
+    height: calc(100% - 4.4cqw);
+    padding: 6.6cqw 0 0 9cqw;
+    font-size: 25.6cqw;
+    line-height: 32cqw;
+  }
+  h1 span { position: relative; z-index: 1; }
+  .faces { width: 59.23%; left: 47.2%; top: auto; bottom: -25cqw; }
+  .pixels:not(.phone) { display: none; }
+  .pixels.phone { display: block; }
+  .phone i:nth-child(1) { left: 57.7%; top: 11.5cqw; width: 42.3%; height: 15cqw; animation-delay: .4s; }
+  .phone i:nth-child(2) { left: 87.4%; top: 26.4cqw; width: 15%; height: 14.6cqw; animation-delay: 1s; }
+  .phone i:nth-child(3) { left: 69.7%; top: 61.8cqw; width: 21.5%; height: 16cqw; animation-delay: .65s; }
+  .phone i:nth-child(4) { left: 88%; bottom: 82cqw; width: 25%; height: 17cqw; animation-delay: 1s; }
+  .phone i:nth-child(5) { left: 69.7%; bottom: 19cqw; width: 25%; height: 15cqw; animation-delay: .65s; }
+  .pixels.phone i:nth-child(n+6) { background: black; animation: none; }
+  .phone i:nth-child(6) { left: 73%; top: 45cqw; width: 20%; height: 14cqw; }
+  .phone i:nth-child(7) { left: 56%; bottom: 60cqw; width: 13%; height: 12cqw; }
+  .phone i:nth-child(8) { left: 58%; bottom: 53cqw; width: 13%; height: 8cqw; }
+
+  .fear { font-size: 6.6cqw; line-height: 8.46cqw; padding: 13.08cqw 0 1.55cqw; }
+  .fear::before { content: none; }
+  .fear .phone { display: flex; }
+  .fear .track { animation-duration: 32s; }
+  .fear .track:nth-child(3n) { margin-left: -10cqw; }
+
+  .event { height: 133cqw; }
+  h2 { font-size: 7.6cqw; line-height: 9.74cqw; padding-top: 5.4cqw; }
+  h2 span:first-child { padding-left: 26%; }
+  .event p { font-size: 8.7cqw; line-height: 10.45cqw; padding-right: 3%; }
+  /* Переопределяем координаты глаз из широкого макета. */
+  .eyes i:nth-child(1) { left: -1% !important; top: -13cqw !important; width: 26% !important; }
+  .eyes i:nth-child(2) { left: 30% !important; top: 67cqw !important; width: 34% !important; }
+  .eyes i:nth-child(3) { left: -12% !important; top: 67cqw !important; width: 30% !important; }
+  .eyes i:nth-child(4) { left: 14% !important; top: 116cqw !important; width: 24% !important; }
+  .eyes i:nth-child(5) { left: 7% !important; top: 36cqw !important; width: 24% !important; }
+  .eyes i:nth-child(6) { left: 94% !important; top: 69cqw !important; width: 16% !important; }
+  .eyes i:nth-child(7) { left: 50% !important; top: 119cqw !important; width: 13% !important; }
+  .eyes i:nth-child(8) { left: 30% !important; top: 84cqw !important; width: 12% !important; }
+  .eyes i:nth-child(9) { left: 68% !important; top: 86cqw !important; width: 24% !important; }
+  .eyes i:nth-child(10) { left: 91% !important; top: 108cqw !important; width: 19% !important; }
+  .eyes i:nth-child(11) { left: 0% !important; top: 111cqw !important; width: 33% !important; }
+  .eyes i:nth-child(n+12) { display: none; }
+  .event::before { top: 78cqw; }
+  .event::after { top: 110cqw; }
+  .ribbon { font-size: 4.55cqw; height: 10.5cqw; line-height: 10.5cqw; }
+  .fair { top: 82cqw; }
+  .invite { top: 106cqw; }
+  .scream { font-size: 14cqw; line-height: 18.29cqw; }
+  .mouth { width: 125%; left: -10%; top: -5cqw; }
+  footer { height: 11.8cqw; font-size: 2.35cqw; padding: 0 2%; }
+}
+@media (max-width: 380px) {
+  header { height: 159.47cqw; }
+  h1 { padding: 3.5cqw 0 0 6.7cqw; }
+  .fear { line-height: 8.53cqw; padding-top: 13.33cqw; padding-bottom: 1.62cqw; }
+}
+@media (max-width: 350px) {
+  header { height: 148.13cqw; }
+  .fear { line-height: 8.4375cqw; padding-top: 13.44cqw; padding-bottom: 1.88cqw; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; }

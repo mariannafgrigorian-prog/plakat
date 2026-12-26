@@ -7,10 +7,20 @@
   <link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="grain" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".76" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".23"/></feComponentTransfer>
+      <feComposite in2="SourceGraphic" operator="atop"/>
+    </filter>
+  </defs>
+</svg>
 <main>
   <header>
-    <img class="faces" src="assets/faces.jpg" alt="">
-    <h1 aria-label="Ярмарка страхов">яр<br>ма<br>рк<br>а</h1>
+    <img class="faces" src="assets/faces-hd.png" alt="">
+    <h1 aria-label="Ярмарка страхов"><span>яр<br>ма<br>рк<br>а</span></h1>
     <div class="pixels black" aria-hidden="true">
       <i style="left:47%;top:0;width:11%;height:24.5cqw"></i>
       <i style="left:47%;top:24.4cqw;width:6%;height:18.5cqw"></i>
@@ -33,6 +43,9 @@
       <i style="left:58.8%;top:51cqw;width:13.5%;height:7.5cqw;animation-delay:685ms"></i>
       <i style="left:78.7%;top:60.8cqw;width:7.4%;height:5.8cqw;animation-delay:1143ms"></i>
     </div>
+    <div class="pixels phone" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
   </header>
   <div class="fear" aria-hidden="true">
     <div class="track"><span>страх страх страх страх страх страх страх страх страх</span><span>страх страх страх страх страх страх страх страх страх</span></div>
@@ -40,6 +53,7 @@
     <div class="track"><span>страх страх страх страх страх страх страх страх страх</span><span>страх страх страх страх страх страх страх страх страх</span></div>
     <div class="track"><span>страх страх страх страх страх страх страх страх страх</span><span>страх страх страх страх страх страх страх страх страх</span></div>
     <div class="track"><span>страх страх страх страх страх страх страх страх страх</span><span>страх страх страх страх страх страх страх страх страх</span></div>
+    <div class="track phone"><span>страх страх страх страх страх страх страх страх страх</span><span>страх страх страх страх страх страх страх страх страх</span></div>
   </div>
   <section class="event">
     <h2><span>ты хочешь</span> <span>посмотреть</span> страху в глаза?</h2>
