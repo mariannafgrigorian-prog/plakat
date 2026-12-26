@@ -225,16 +225,29 @@ footer {
   .pixels.phone { display: block; }
   .phone i:nth-child(1) { left: 57.7%; top: 11.5cqw; width: 42.3%; height: 15cqw; animation-delay: .4s; }
   .phone i:nth-child(2) { left: 87.4%; top: 26.4cqw; width: 15%; height: 14.6cqw; animation-delay: 1s; }
-  .phone i:nth-child(3) { left: 69.7%; top: 61.8cqw; width: 21.5%; height: 16cqw; animation-delay: .65s; }
-  .phone i:nth-child(4) { left: 88%; bottom: 82cqw; width: 25%; height: 17cqw; animation-delay: 1s; }
+  .phone i:nth-child(3) { left: 69.7%; top: 61.8cqw; width: 21.5%; height: 16.2cqw; animation-delay: .65s; }
+  .phone i:nth-child(4) { left: 88%; bottom: 82.3cqw; width: 25%; height: 17.2cqw; animation-delay: 1s; }
   .phone i:nth-child(5) { left: 69.7%; bottom: 19cqw; width: 25%; height: 15cqw; animation-delay: .65s; }
-  .pixels.phone i:nth-child(n+6) { background: black; animation: none; }
-  .phone i:nth-child(6) { left: 73%; top: 45cqw; width: 20%; height: 14cqw; }
-  .phone i:nth-child(7) { left: 56%; bottom: 60cqw; width: 13%; height: 12cqw; }
-  .phone i:nth-child(8) { left: 58%; bottom: 53cqw; width: 13%; height: 8cqw; }
+  .phone i:nth-child(6) { left: 82.8%; top: 56.6cqw; width: 19.5%; height: 10.3cqw; animation-delay: .9s; }
+  .phone i:nth-child(7) { left: 51.8%; bottom: 59.7cqw; width: 13.4%; height: 11.8cqw; animation-delay: .15s; }
+  .phone i:nth-child(8) { left: 58.5%; bottom: 52.6cqw; width: 12.6%; height: 7.8cqw; animation-delay: .42s; }
+  .pixels.phone i:nth-child(n+9) { background: black; animation: none; }
+  .phone i:nth-child(9) { left: 67.7%; top: 20cqw; width: 14.6%; height: 28.2cqw; }
+  .phone i:nth-child(10) { left: 79%; top: 44.9cqw; width: 14.6%; height: 14.1cqw; }
+  .phone i:nth-child(11) { left: 91.8%; top: 0; width: 14.6%; height: 13.1cqw; }
+  .phone i:nth-child(12) { left: 38.7%; bottom: -4.9cqw; width: 29%; height: 12.3cqw; }
+
 
   .fear { font-size: 6.6cqw; line-height: 8.46cqw; padding: 13.08cqw 0 1.55cqw; }
-  .fear::before { content: none; }
+  .fear { background: linear-gradient(to bottom, transparent 13cqw, var(--pink) 13cqw); }
+  .fear::before { bottom: auto; top: 0; width: 36%; height: 13.1cqw; background: var(--pink); }
+  header { overflow: visible; }
+  .faces { clip-path: inset(0 0 12cqw); z-index: 1; }
+  .pixels.phone i { z-index: 2; }
+  .pixels.phone i:nth-child(12) { z-index: 0; }
+  .phone i:nth-child(-n+8) { z-index: 3; }
+  .pixels.phone { position: absolute; inset: 0; }
+
   .fear .phone { display: flex; }
   .fear .track { animation-duration: 32s; }
   .fear .track:nth-child(3n) { margin-left: -10cqw; }
@@ -244,17 +257,17 @@ footer {
   h2 span:first-child { padding-left: 26%; }
   .event p { font-size: 8.7cqw; line-height: 10.45cqw; padding-right: 3%; }
   /* Переопределяем координаты глаз из широкого макета. */
-  .eyes i:nth-child(1) { left: -1% !important; top: -13cqw !important; width: 26% !important; }
-  .eyes i:nth-child(2) { left: 30% !important; top: 67cqw !important; width: 34% !important; }
-  .eyes i:nth-child(3) { left: -12% !important; top: 67cqw !important; width: 30% !important; }
-  .eyes i:nth-child(4) { left: 14% !important; top: 116cqw !important; width: 24% !important; }
-  .eyes i:nth-child(5) { left: 7% !important; top: 36cqw !important; width: 24% !important; }
-  .eyes i:nth-child(6) { left: 94% !important; top: 69cqw !important; width: 16% !important; }
-  .eyes i:nth-child(7) { left: 50% !important; top: 119cqw !important; width: 13% !important; }
-  .eyes i:nth-child(8) { left: 30% !important; top: 84cqw !important; width: 12% !important; }
-  .eyes i:nth-child(9) { left: 68% !important; top: 86cqw !important; width: 24% !important; }
-  .eyes i:nth-child(10) { left: 91% !important; top: 108cqw !important; width: 19% !important; }
-  .eyes i:nth-child(11) { left: 0% !important; top: 111cqw !important; width: 33% !important; }
+  .eyes i:nth-child(1) { left: 2% !important; top: -8cqw !important; width: 23% !important; }
+  .eyes i:nth-child(2) { left: 11% !important; top: 72cqw !important; width: 23% !important; }
+  .eyes i:nth-child(3) { left: -9% !important; top: 43cqw !important; width: 21% !important; }
+  .eyes i:nth-child(4) { left: 7% !important; top: 100cqw !important; width: 22% !important; }
+  .eyes i:nth-child(5) { left: 17% !important; top: 35cqw !important; width: 17% !important; }
+  .eyes i:nth-child(6) { left: 96% !important; top: 82cqw !important; width: 14% !important; }
+  .eyes i:nth-child(7) { left: 35% !important; top: 119cqw !important; width: 11% !important; }
+  .eyes i:nth-child(8) { left: 32% !important; top: 66cqw !important; width: 10% !important; }
+  .eyes i:nth-child(9) { left: 80% !important; top: 68cqw !important; width: 14% !important; }
+  .eyes i:nth-child(10) { left: 91% !important; top: 108cqw !important; width: 15% !important; }
+  .eyes i:nth-child(11) { left: 49% !important; top: 85cqw !important; width: 18% !important; }
   .eyes i:nth-child(n+12) { display: none; }
   .event::before { top: 78cqw; }
   .event::after { top: 110cqw; }
@@ -272,6 +285,9 @@ footer {
 }
 @media (max-width: 350px) {
   header { height: 148.13cqw; }
+  .phone i:nth-child(3) { left: 70%; width: 26%; }
+  .phone i:nth-child(4) { bottom: 71cqw; }
+  .phone i:nth-child(7) { bottom: 59.5cqw; }
   .fear { line-height: 8.4375cqw; padding-top: 13.44cqw; padding-bottom: 1.88cqw; }
 }
 @media (prefers-reduced-motion: reduce) {
