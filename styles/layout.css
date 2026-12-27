@@ -95,17 +95,11 @@ h2 span + span::before { animation-delay: .75s; }
   68%, 71% { translate: 4% -3%; }
   70% { translate: -5% 2%; }
 }
-.ribbon, .event::before, .event::after {
+.ribbon {
   position: absolute;
   left: -10%;
   width: 120%;
   height: 9cqw;
-  background: var(--dark);
-  content: "";
-}
-.event::before { top: 62cqw; rotate: 4.5deg; height: 12cqw; z-index: 1; }
-.event::after { top: 85cqw; }
-.ribbon {
   overflow: hidden;
   color: white;
   background: var(--pink);
@@ -113,8 +107,8 @@ h2 span + span::before { animation-delay: .75s; }
   line-height: 9cqw;
   z-index: 3;
 }
-.fair { top: 61cqw; rotate: -11deg; }
-.invite { top: 85.5cqw; rotate: -4.5deg; }
+.fair { top: 61cqw; rotate: -11deg; box-shadow: 0 2.7cqw var(--dark); }
+.invite { top: 85.5cqw; rotate: -4.5deg; box-shadow: 0 -2.5cqw var(--dark); }
 .scream {
   background: black;
   color: white;
@@ -269,8 +263,6 @@ footer {
   .eyes i:nth-child(10) { left: 91% !important; top: 108cqw !important; width: 15% !important; }
   .eyes i:nth-child(11) { left: 49% !important; top: 85cqw !important; width: 18% !important; }
   .eyes i:nth-child(n+12) { display: none; }
-  .event::before { top: 78cqw; }
-  .event::after { top: 110cqw; }
   .ribbon { font-size: 4.55cqw; height: 10.5cqw; line-height: 10.5cqw; }
   .fair { top: 82cqw; }
   .invite { top: 106cqw; }
