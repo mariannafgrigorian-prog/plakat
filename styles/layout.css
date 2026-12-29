@@ -86,14 +86,51 @@ h2 span + span::before { animation-delay: .75s; }
   border-radius: 50%;
   background: center / 141% url("../assets/eye.jpg");
   filter: grayscale(1) url("#grain");
-  animation: roll var(--speed) steps(24) var(--delay) infinite, twitch 3.8s step-end var(--delay) infinite;
 }
-.eyes i:nth-child(even) { animation-direction: reverse, normal; }
-@keyframes roll { to { rotate: 360deg; } }
-@keyframes twitch {
-  0%, 66%, 73%, 100% { translate: 0; }
-  68%, 71% { translate: 4% -3%; }
-  70% { translate: -5% 2%; }
+.eyes i::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: inherit;
+  mask-image: radial-gradient(closest-side, black 69%, transparent 79%);
+  animation: gaze-1 5s ease-in-out infinite;
+}
+.eyes i:nth-child(5n+2)::after { animation-name: gaze-2; }
+.eyes i:nth-child(5n+3)::after { animation-name: gaze-3; }
+.eyes i:nth-child(5n+4)::after { animation-name: gaze-4; }
+.eyes i:nth-child(5n+5)::after { animation-name: gaze-5; }
+@keyframes gaze-1 {
+  0%, 7% { transform: translate(0%, 0%); }
+  10%, 31% { transform: translate(-10%, 2%); }
+  34%, 61% { transform: translate(8%, -5%); }
+  64%, 76% { transform: translate(-10%, -1%); }
+  79%, 100% { transform: translate(0); }
+}
+@keyframes gaze-2 {
+  0%, 19% { transform: translate(0%, 0%); }
+  22%, 47% { transform: translate(-4%, 9%); }
+  50%, 76% { transform: translate(9%, 4%); }
+  79%, 100% { transform: translate(0); }
+}
+@keyframes gaze-3 {
+  0%, 14% { transform: translate(0%, 0%); }
+  17%, 36% { transform: translate(-9%, -4%); }
+  39%, 57% { transform: translate(10%, 0%); }
+  60%, 76% { transform: translate(-6%, 8%); }
+  79%, 100% { transform: translate(0); }
+}
+@keyframes gaze-4 {
+  0%, 10% { transform: translate(0%, 0%); }
+  13%, 38% { transform: translate(8%, -6%); }
+  41%, 76% { transform: translate(-9%, 3%); }
+  79%, 100% { transform: translate(0); }
+}
+@keyframes gaze-5 {
+  0%, 22% { transform: translate(0%, 0%); }
+  25%, 43% { transform: translate(10%, -2%); }
+  46%, 65% { transform: translate(-4%, -8%); }
+  68%, 76% { transform: translate(7%, -4%); }
+  79%, 100% { transform: translate(0); }
 }
 .ribbon {
   position: absolute;
